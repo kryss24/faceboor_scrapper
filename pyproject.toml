@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "group-scraper-py"
+version = "0.1.0"
+description = "Un scraper de groupes Facebook inspiré d'Apify"
+dependencies = [
+    "playwright",
+    "playwright-stealth",
+    "beautifulsoup4"
+]
